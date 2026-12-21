@@ -1,0 +1,62 @@
+{
+	"flags": {
+    "enable_world_storage_migration_prompt": {
+      "type" "boolean",
+      "value": true
+    },
+    "enable_serverside_noesis_ui": {
+      "type" "boolean",
+      "value": true
+    },
+    "enable_noesis_inventory": {
+      "type" "boolean",
+      "value": true
+    },
+		"enable_cosmetics_halloween_2026": {
+			"type": "boolean",
+			"value": true
+		},
+		"enable_discord_integration": {
+			"type": "boolean",
+			"value": true
+		},
+		"enable_in_game_discord_link": {
+			"type": "boolean",
+			"value": true
+		},
+		"enable_minigames": {
+			"type": "boolean",
+			"value": true
+		},
+		"enable_mod_browser": {
+			"type": "boolean",
+			"value": true
+		},
+		"enable_new_server_discovery": {
+			"type": "boolean",
+			"value": true
+		},
+		"enable_news_tiles": {
+			"type": "boolean",
+			"value": true
+		},
+		"enable_parties": {
+			"type": "boolean",
+			"value": true
+		},
+		"enable_rocksdb_default_world_storage": {
+			"type": "boolean",
+			"value": true
+		},
+		"enable_server_discovery_ugc_display": {
+			"type": "boolean",
+			"value": true
+		},
+		"enable_social_layer": {
+			"type": "boolean",
+			"value": true
+		}
+	},
+	"manifest_url": "",
+	"version": ""
+}
