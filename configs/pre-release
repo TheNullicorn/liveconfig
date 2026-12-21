@@ -1,15 +1,15 @@
 {
 	"flags": {
     "enable_world_storage_migration_prompt": {
-      "type" "boolean",
+      "type": "boolean",
       "value": true
     },
     "enable_serverside_noesis_ui": {
-      "type" "boolean",
+      "type": "boolean",
       "value": true
     },
     "enable_noesis_inventory": {
-      "type" "boolean",
+      "type": "boolean",
       "value": true
     },
 		"enable_cosmetics_halloween_2026": {
