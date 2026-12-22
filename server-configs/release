@@ -1,0 +1,13 @@
+{
+  "version": "",
+  "flags": {
+    "enable_ice_framework": {
+      "type": "boolean",
+      "value": true
+    },
+    "ice_stun_servers": {
+      "type": "string",
+      "value": "stun.cloudflare.com:3478"
+    }
+  }
+}
